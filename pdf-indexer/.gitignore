@@ -1,0 +1,21 @@
+# Environment Variables
+.env
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Database
+knowledge.db
+
+# OS Files
+.DS_Store
+
+# Virtual Environment
+venv/
+env/
+
+# Outputs
+indexes/
+*.html
+config.json
